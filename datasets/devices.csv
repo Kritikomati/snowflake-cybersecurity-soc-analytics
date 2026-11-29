@@ -1,0 +1,221 @@
+device_id,employee_id,device_type,operating_system,device_location,is_managed,last_patch_date,device_risk_level
+DEV0001,EMP0137,Mobile,Android,Calgary,True,2025-02-05,Medium
+DEV0002,EMP0088,Laptop,Ubuntu Linux,Chicago,False,2025-02-24,Low
+DEV0003,EMP0093,Mobile,Android,Montreal,True,2025-08-11,Low
+DEV0004,EMP0134,Server,iOS,Vancouver,False,2025-08-27,Low
+DEV0005,EMP0069,Server,Windows 10,Vancouver,True,2025-05-23,High
+DEV0006,EMP0063,Mobile,iOS,Chicago,False,2025-06-22,Low
+DEV0007,EMP0084,Desktop,Ubuntu Linux,Montreal,True,2025-07-01,High
+DEV0008,EMP0088,Server,iOS,Chicago,True,2025-10-12,Low
+DEV0009,EMP0049,Laptop,Windows 10,Calgary,False,2025-09-08,Medium
+DEV0010,EMP0062,Mobile,Android,Montreal,False,2025-08-18,High
+DEV0011,EMP0024,Server,Windows 10,Vancouver,False,2025-12-21,Low
+DEV0012,EMP0149,Server,Ubuntu Linux,New York,True,2025-08-06,Critical
+DEV0013,EMP0141,Server,macOS,Toronto,False,2025-05-19,Low
+DEV0014,EMP0060,Laptop,Android,Calgary,True,2025-06-11,Low
+DEV0015,EMP0138,Desktop,Windows 10,Montreal,True,2026-01-14,Medium
+DEV0016,EMP0135,Tablet,macOS,Ottawa,True,2026-03-03,Low
+DEV0017,EMP0059,Server,Windows 10,Calgary,True,2025-01-08,Medium
+DEV0018,EMP0033,Server,Windows 11,New York,True,2025-10-11,Low
+DEV0019,EMP0033,Mobile,Windows 11,New York,True,2025-10-21,Low
+DEV0020,EMP0123,Mobile,macOS,Vancouver,True,2026-05-10,Low
+DEV0021,EMP0123,Laptop,Windows 11,Vancouver,False,2025-09-09,Low
+DEV0022,EMP0014,Desktop,Windows 10,Montreal,True,2025-02-13,Critical
+DEV0023,EMP0031,Tablet,Ubuntu Linux,Ottawa,True,2026-02-02,Medium
+DEV0024,EMP0116,Mobile,macOS,Chicago,False,2025-06-06,Medium
+DEV0025,EMP0016,Tablet,Android,Chicago,True,2026-05-01,High
+DEV0026,EMP0055,Server,Android,Chicago,True,2025-03-22,Low
+DEV0027,EMP0142,Laptop,Windows 10,Vancouver,True,2025-07-29,Medium
+DEV0028,EMP0121,Server,Windows 11,New York,True,2025-05-28,Medium
+DEV0029,EMP0117,Laptop,Android,Vancouver,True,2026-04-19,Low
+DEV0030,EMP0051,Mobile,Windows 11,Chicago,True,2025-11-28,Low
+DEV0031,EMP0069,Desktop,Windows 11,Vancouver,True,2025-03-26,High
+DEV0032,EMP0146,Server,Ubuntu Linux,Chicago,True,2025-08-28,Medium
+DEV0033,EMP0104,Server,iOS,Montreal,False,2025-08-13,Low
+DEV0034,EMP0011,Mobile,Android,Toronto,True,2025-11-06,Low
+DEV0035,EMP0024,Desktop,Android,Vancouver,True,2026-01-27,Medium
+DEV0036,EMP0069,Tablet,Windows 11,Vancouver,True,2025-08-29,Medium
+DEV0037,EMP0114,Server,Windows 10,Ottawa,False,2025-11-22,High
+DEV0038,EMP0024,Mobile,macOS,Vancouver,False,2025-06-20,Low
+DEV0039,EMP0027,Desktop,macOS,Toronto,False,2025-12-22,Medium
+DEV0040,EMP0103,Tablet,Windows 11,Montreal,False,2025-02-15,Low
+DEV0041,EMP0083,Laptop,Ubuntu Linux,Toronto,True,2025-12-03,High
+DEV0042,EMP0119,Mobile,Windows 11,Ottawa,True,2025-09-23,Low
+DEV0043,EMP0128,Mobile,Windows 11,Toronto,True,2025-05-17,Medium
+DEV0044,EMP0074,Mobile,Android,Chicago,False,2025-03-04,Low
+DEV0045,EMP0062,Desktop,macOS,Montreal,True,2025-10-10,Low
+DEV0046,EMP0058,Laptop,Ubuntu Linux,Calgary,True,2025-11-28,High
+DEV0047,EMP0128,Server,iOS,Toronto,True,2025-08-01,High
+DEV0048,EMP0121,Desktop,Ubuntu Linux,New York,True,2025-07-16,Low
+DEV0049,EMP0131,Desktop,Windows 11,Chicago,True,2026-01-31,High
+DEV0050,EMP0107,Server,iOS,Calgary,True,2026-02-25,Low
+DEV0051,EMP0077,Tablet,iOS,Vancouver,False,2026-03-20,Low
+DEV0052,EMP0138,Mobile,macOS,Montreal,True,2025-10-10,High
+DEV0053,EMP0097,Mobile,macOS,Vancouver,True,2025-12-24,Low
+DEV0054,EMP0099,Desktop,Ubuntu Linux,Ottawa,True,2025-06-12,Medium
+DEV0055,EMP0098,Mobile,Android,Calgary,True,2025-09-11,Critical
+DEV0056,EMP0033,Tablet,iOS,New York,True,2026-03-22,Low
+DEV0057,EMP0113,Laptop,iOS,Chicago,False,2025-01-08,Medium
+DEV0058,EMP0105,Desktop,Windows 11,Calgary,False,2026-02-05,Critical
+DEV0059,EMP0087,Tablet,Android,Chicago,False,2025-11-29,Low
+DEV0060,EMP0085,Tablet,Ubuntu Linux,Montreal,True,2025-11-17,Medium
+DEV0061,EMP0125,Tablet,Windows 11,Ottawa,True,2025-05-01,Medium
+DEV0062,EMP0074,Desktop,Android,Chicago,True,2025-08-11,Critical
+DEV0063,EMP0026,Mobile,Windows 10,Calgary,True,2026-04-08,Low
+DEV0064,EMP0084,Laptop,macOS,Montreal,True,2025-07-11,Low
+DEV0065,EMP0063,Tablet,Ubuntu Linux,Chicago,True,2025-03-29,Low
+DEV0066,EMP0098,Tablet,Android,Calgary,True,2025-09-12,High
+DEV0067,EMP0037,Desktop,Ubuntu Linux,Chicago,True,2025-08-24,Low
+DEV0068,EMP0003,Mobile,macOS,Calgary,True,2025-02-07,Low
+DEV0069,EMP0089,Tablet,macOS,Toronto,False,2025-12-20,Low
+DEV0070,EMP0078,Desktop,Ubuntu Linux,Calgary,False,2025-02-24,Low
+DEV0071,EMP0147,Server,iOS,Toronto,True,2025-12-25,Low
+DEV0072,EMP0102,Server,Windows 11,Montreal,True,2026-04-12,Medium
+DEV0073,EMP0128,Server,Windows 10,Toronto,True,2025-04-23,Medium
+DEV0074,EMP0065,Desktop,Android,Chicago,True,2026-04-08,Medium
+DEV0075,EMP0011,Server,Ubuntu Linux,Toronto,True,2025-10-24,Low
+DEV0076,EMP0034,Laptop,macOS,Toronto,True,2026-01-18,Low
+DEV0077,EMP0052,Desktop,iOS,Calgary,True,2025-09-29,Medium
+DEV0078,EMP0070,Desktop,macOS,Toronto,False,2026-05-11,High
+DEV0079,EMP0087,Laptop,Ubuntu Linux,Chicago,True,2025-03-14,High
+DEV0080,EMP0058,Mobile,iOS,Calgary,True,2025-02-16,High
+DEV0081,EMP0004,Server,iOS,Vancouver,True,2025-08-21,Low
+DEV0082,EMP0068,Tablet,Ubuntu Linux,New York,True,2025-02-25,Medium
+DEV0083,EMP0121,Laptop,iOS,New York,True,2026-04-14,Medium
+DEV0084,EMP0017,Mobile,Android,Vancouver,True,2025-11-29,Low
+DEV0085,EMP0036,Laptop,Windows 11,Montreal,True,2025-09-10,Low
+DEV0086,EMP0061,Tablet,Windows 10,Vancouver,False,2025-08-21,Low
+DEV0087,EMP0139,Mobile,iOS,Chicago,True,2026-03-30,Low
+DEV0088,EMP0026,Mobile,iOS,Calgary,False,2026-04-26,Critical
+DEV0089,EMP0009,Server,Windows 10,Toronto,False,2025-08-16,Critical
+DEV0090,EMP0093,Laptop,Android,Montreal,True,2025-10-06,High
+DEV0091,EMP0092,Laptop,Ubuntu Linux,Calgary,True,2025-04-08,Critical
+DEV0092,EMP0117,Laptop,Android,Vancouver,True,2025-11-25,Medium
+DEV0093,EMP0006,Laptop,macOS,Montreal,True,2025-03-06,High
+DEV0094,EMP0053,Laptop,iOS,Vancouver,True,2025-10-28,Low
+DEV0095,EMP0060,Server,Windows 10,Calgary,True,2025-05-22,High
+DEV0096,EMP0038,Desktop,iOS,Ottawa,True,2026-02-13,Low
+DEV0097,EMP0007,Desktop,Windows 11,Calgary,True,2026-02-09,High
+DEV0098,EMP0083,Laptop,Windows 10,Toronto,True,2025-01-27,Low
+DEV0099,EMP0108,Tablet,Windows 11,New York,True,2025-09-01,Low
+DEV0100,EMP0093,Tablet,iOS,Montreal,True,2025-08-20,Medium
+DEV0101,EMP0012,Tablet,macOS,New York,False,2025-11-26,Critical
+DEV0102,EMP0016,Mobile,Ubuntu Linux,Chicago,False,2025-12-18,Low
+DEV0103,EMP0114,Laptop,Windows 11,Ottawa,True,2025-11-08,Low
+DEV0104,EMP0033,Server,iOS,New York,True,2025-07-15,Critical
+DEV0105,EMP0136,Server,Ubuntu Linux,Chicago,False,2025-02-20,High
+DEV0106,EMP0030,Tablet,Android,Chicago,True,2025-08-09,Medium
+DEV0107,EMP0059,Mobile,macOS,Calgary,False,2025-07-24,Low
+DEV0108,EMP0025,Server,Ubuntu Linux,Calgary,True,2025-12-07,Low
+DEV0109,EMP0040,Mobile,Windows 11,Vancouver,True,2026-03-02,Low
+DEV0110,EMP0111,Laptop,Android,Montreal,True,2026-02-20,Low
+DEV0111,EMP0016,Tablet,iOS,Chicago,True,2025-12-10,Low
+DEV0112,EMP0091,Mobile,Android,New York,True,2026-05-11,Low
+DEV0113,EMP0080,Server,Windows 11,Toronto,True,2025-03-21,Medium
+DEV0114,EMP0058,Laptop,macOS,Calgary,True,2025-02-28,High
+DEV0115,EMP0147,Desktop,Ubuntu Linux,Toronto,True,2025-11-08,High
+DEV0116,EMP0069,Laptop,Windows 10,Vancouver,True,2025-12-26,High
+DEV0117,EMP0087,Server,Windows 11,Chicago,True,2026-03-22,Low
+DEV0118,EMP0103,Laptop,Windows 10,Montreal,True,2025-02-16,Medium
+DEV0119,EMP0056,Mobile,Ubuntu Linux,New York,False,2025-06-24,Low
+DEV0120,EMP0080,Server,iOS,Toronto,True,2026-03-29,Low
+DEV0121,EMP0041,Tablet,Windows 11,Ottawa,True,2025-05-20,Low
+DEV0122,EMP0109,Mobile,iOS,Chicago,False,2025-08-01,Low
+DEV0123,EMP0132,Laptop,macOS,Vancouver,False,2025-02-26,Low
+DEV0124,EMP0125,Tablet,Android,Ottawa,True,2025-01-24,Low
+DEV0125,EMP0015,Laptop,Windows 10,Toronto,True,2026-04-30,Low
+DEV0126,EMP0036,Server,macOS,Montreal,True,2025-03-03,Low
+DEV0127,EMP0111,Desktop,Windows 10,Montreal,False,2025-09-30,Medium
+DEV0128,EMP0129,Tablet,Android,Chicago,True,2025-02-06,Low
+DEV0129,EMP0011,Mobile,Windows 11,Toronto,False,2026-04-17,Low
+DEV0130,EMP0081,Tablet,Ubuntu Linux,Montreal,False,2025-12-30,Medium
+DEV0131,EMP0075,Laptop,Ubuntu Linux,Toronto,True,2026-05-10,Low
+DEV0132,EMP0118,Server,Windows 11,Toronto,False,2026-03-09,Low
+DEV0133,EMP0112,Tablet,Ubuntu Linux,Toronto,True,2025-07-22,High
+DEV0134,EMP0087,Desktop,macOS,Chicago,True,2025-02-09,Medium
+DEV0135,EMP0030,Tablet,iOS,Chicago,True,2026-04-09,High
+DEV0136,EMP0090,Desktop,Windows 10,Calgary,True,2025-03-16,Low
+DEV0137,EMP0045,Tablet,Windows 10,Toronto,True,2025-04-01,Critical
+DEV0138,EMP0127,Mobile,iOS,Calgary,False,2025-12-15,High
+DEV0139,EMP0145,Tablet,macOS,Montreal,True,2025-03-19,Low
+DEV0140,EMP0121,Mobile,Android,New York,True,2026-02-12,Low
+DEV0141,EMP0015,Server,iOS,Toronto,True,2025-06-08,Medium
+DEV0142,EMP0010,Laptop,macOS,Montreal,True,2025-02-09,Medium
+DEV0143,EMP0024,Tablet,iOS,Vancouver,False,2025-08-25,Medium
+DEV0144,EMP0011,Mobile,iOS,Toronto,True,2025-06-14,Medium
+DEV0145,EMP0129,Desktop,Windows 11,Chicago,False,2025-02-22,High
+DEV0146,EMP0088,Laptop,iOS,Chicago,True,2025-01-21,Low
+DEV0147,EMP0113,Mobile,iOS,Chicago,True,2025-07-06,Low
+DEV0148,EMP0073,Mobile,Ubuntu Linux,Montreal,True,2025-12-14,Medium
+DEV0149,EMP0086,Laptop,macOS,Vancouver,True,2025-10-13,Medium
+DEV0150,EMP0073,Server,Android,Montreal,True,2025-06-20,Low
+DEV0151,EMP0037,Server,macOS,Chicago,False,2025-03-08,Medium
+DEV0152,EMP0022,Server,iOS,Ottawa,False,2025-11-26,High
+DEV0153,EMP0033,Tablet,Windows 11,New York,False,2025-09-18,Low
+DEV0154,EMP0093,Server,Windows 10,Montreal,True,2025-06-24,Critical
+DEV0155,EMP0125,Desktop,Windows 10,Ottawa,True,2025-03-21,Low
+DEV0156,EMP0026,Tablet,iOS,Calgary,True,2025-12-05,Low
+DEV0157,EMP0034,Tablet,Ubuntu Linux,Toronto,True,2025-03-25,Low
+DEV0158,EMP0043,Mobile,Windows 11,Vancouver,False,2025-07-06,Medium
+DEV0159,EMP0061,Mobile,iOS,Vancouver,True,2026-01-21,Medium
+DEV0160,EMP0115,Desktop,iOS,Calgary,True,2025-06-08,Critical
+DEV0161,EMP0121,Desktop,macOS,New York,False,2025-08-25,High
+DEV0162,EMP0098,Tablet,iOS,Calgary,False,2026-05-10,Low
+DEV0163,EMP0052,Tablet,Windows 10,Calgary,True,2025-01-27,Medium
+DEV0164,EMP0096,Tablet,Windows 11,Chicago,True,2025-05-26,Low
+DEV0165,EMP0042,Server,Ubuntu Linux,New York,True,2026-03-02,Low
+DEV0166,EMP0057,Mobile,macOS,Calgary,True,2025-08-01,Low
+DEV0167,EMP0129,Server,Windows 10,Chicago,False,2025-02-11,Low
+DEV0168,EMP0008,Server,Windows 11,Chicago,True,2026-02-10,Low
+DEV0169,EMP0010,Server,Ubuntu Linux,Montreal,True,2026-01-24,Medium
+DEV0170,EMP0115,Tablet,Windows 11,Calgary,True,2025-01-10,Low
+DEV0171,EMP0039,Tablet,Android,Toronto,False,2025-02-26,High
+DEV0172,EMP0061,Server,Windows 11,Vancouver,True,2025-05-03,Low
+DEV0173,EMP0118,Laptop,Windows 11,Toronto,False,2025-11-02,Medium
+DEV0174,EMP0132,Tablet,Windows 10,Vancouver,True,2025-05-30,Low
+DEV0175,EMP0091,Desktop,iOS,New York,False,2025-04-06,Medium
+DEV0176,EMP0022,Tablet,macOS,Ottawa,True,2026-05-04,Medium
+DEV0177,EMP0130,Tablet,iOS,Toronto,True,2025-07-19,High
+DEV0178,EMP0012,Mobile,macOS,New York,True,2026-01-18,Low
+DEV0179,EMP0018,Server,Windows 10,New York,True,2026-01-31,Medium
+DEV0180,EMP0086,Desktop,Windows 11,Vancouver,True,2025-10-07,Low
+DEV0181,EMP0045,Mobile,Android,Toronto,False,2025-11-20,Low
+DEV0182,EMP0035,Laptop,Android,Montreal,False,2025-01-19,Low
+DEV0183,EMP0012,Desktop,Windows 11,New York,True,2026-04-23,Low
+DEV0184,EMP0102,Tablet,Ubuntu Linux,Montreal,True,2025-01-19,High
+DEV0185,EMP0049,Server,macOS,Calgary,True,2026-03-20,Medium
+DEV0186,EMP0070,Laptop,macOS,Toronto,False,2026-04-01,Low
+DEV0187,EMP0113,Mobile,macOS,Chicago,True,2025-09-12,Medium
+DEV0188,EMP0095,Tablet,macOS,Toronto,True,2026-01-08,Low
+DEV0189,EMP0111,Tablet,Windows 10,Montreal,True,2025-06-14,Low
+DEV0190,EMP0084,Server,macOS,Montreal,False,2025-11-05,Medium
+DEV0191,EMP0043,Mobile,macOS,Vancouver,False,2025-01-22,Medium
+DEV0192,EMP0091,Tablet,Ubuntu Linux,New York,True,2025-11-24,Critical
+DEV0193,EMP0015,Laptop,Android,Toronto,False,2025-07-06,Medium
+DEV0194,EMP0041,Laptop,Windows 10,Ottawa,False,2025-01-18,Low
+DEV0195,EMP0061,Server,macOS,Vancouver,False,2026-05-02,Medium
+DEV0196,EMP0040,Mobile,macOS,Vancouver,True,2025-08-16,High
+DEV0197,EMP0147,Desktop,iOS,Toronto,True,2025-07-23,Low
+DEV0198,EMP0072,Desktop,Windows 11,Montreal,True,2026-01-12,Low
+DEV0199,EMP0133,Mobile,iOS,Calgary,True,2025-05-15,High
+DEV0200,EMP0115,Desktop,iOS,Calgary,True,2025-12-22,High
+DEV0201,EMP0126,Desktop,Windows 11,Calgary,True,2026-03-13,Low
+DEV0202,EMP0045,Mobile,Windows 11,Toronto,True,2025-12-08,Low
+DEV0203,EMP0017,Tablet,iOS,Vancouver,True,2026-04-02,Low
+DEV0204,EMP0041,Desktop,macOS,Ottawa,True,2025-03-04,Critical
+DEV0205,EMP0036,Desktop,Ubuntu Linux,Montreal,True,2025-07-04,Medium
+DEV0206,EMP0095,Mobile,iOS,Toronto,True,2025-11-10,High
+DEV0207,EMP0017,Server,Ubuntu Linux,Vancouver,False,2025-09-27,Low
+DEV0208,EMP0105,Tablet,Windows 11,Calgary,True,2026-05-13,Low
+DEV0209,EMP0019,Mobile,Ubuntu Linux,Calgary,True,2025-03-07,High
+DEV0210,EMP0142,Tablet,Windows 10,Vancouver,True,2025-08-10,Medium
+DEV0211,EMP0015,Laptop,iOS,Toronto,True,2025-06-05,Low
+DEV0212,EMP0083,Desktop,macOS,Toronto,True,2026-03-10,Low
+DEV0213,EMP0051,Tablet,macOS,Chicago,True,2025-11-17,Low
+DEV0214,EMP0137,Laptop,iOS,Calgary,True,2025-10-31,Critical
+DEV0215,EMP0040,Desktop,Android,Vancouver,True,2026-03-08,High
+DEV0216,EMP0011,Laptop,Windows 11,Toronto,True,2026-05-01,Medium
+DEV0217,EMP0148,Server,Android,New York,True,2026-01-28,Medium
+DEV0218,EMP0008,Mobile,Android,Chicago,True,2025-11-25,Critical
+DEV0219,EMP0124,Desktop,Android,Montreal,False,2025-06-02,Medium
+DEV0220,EMP0016,Desktop,Ubuntu Linux,Chicago,False,2025-09-05,Medium
